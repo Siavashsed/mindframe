@@ -905,5 +905,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Chronic Stress Rewires Your Prefrontal Cortex, and Rest Can Rewire It Back",
+    "slug": "chronic-stress-reshapes-prefrontal-cortex",
+    "meta_description": "Chronic stress reshapes the prefrontal cortex by trimming its connections and handing control to habit circuits. Here's what reverses and what's still unknown.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/5311612/pexels-photo-5311612.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pnas.org",
+      "science.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Neuralink's Pig Demo Showed a Chip, Not a Cure",
+    "slug": "neuralink-pig-demo-2020-brain-interface-2",
+    "meta_description": "Neuralink's August 2020 pig demo was real engineering, but it isn't medicine yet. Here's what the brain-computer interface livestream did and didn't prove.",
+    "date": "February 16, 2020",
+    "date_iso": "2020-02-16",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/8851547/pexels-photo-8851547.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "jmir.org",
+      "neuralink.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
