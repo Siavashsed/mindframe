@@ -942,5 +942,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Anxiety Feels Physical Because Your Brain Reads Your Body Like a Weather Report",
+    "slug": "why-anxiety-feels-physical",
+    "meta_description": "Why anxiety feels physical: how the insula, amygdala and vagus nerve turn worry into a racing heart and a knotted gut, and what actually calms it.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/13216600/pexels-photo-13216600.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "nimh.nih.gov",
+      "cell.com",
+      "doi.org",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA Rejected MDMA Therapy in 2024, and the Blinding Problem Earned It",
+    "slug": "fda-rejected-mdma-therapy-2024",
+    "meta_description": "The FDA turned down MDMA-assisted therapy for PTSD in August 2024. Here's what the advisory panel saw, why blinding broke, and what it means for psychedelic science.",
+    "date": "January 20, 2024",
+    "date_iso": "2024-01-20",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/4033301/pexels-photo-4033301.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "fda.gov",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
