@@ -981,5 +981,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Old Songs Hit Hard Because Your Teenage Brain Was Taking Notes",
+    "slug": "neuroscience-nostalgia-why-old-songs-hit",
+    "meta_description": "The neuroscience of nostalgia explained: why old songs hit so hard, from dopamine and memory hubs to the teenage bump, with real studies.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/5764288/pexels-photo-5764288.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "academic.oup.com",
+      "journals.sagepub.com",
+      "psycnet.apa.org"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Esketamine Got FDA Approval, and Depression Care Got Its First New Idea in Decades",
+    "slug": "esketamine-fda-approval-2019-depression-4",
+    "meta_description": "The FDA approved esketamine nasal spray on March 5, 2019. Here's what the trials show, what the reaction got right, and what it means for depression care.",
+    "date": "January 12, 2019",
+    "date_iso": "2019-01-12",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7176176/pexels-photo-7176176.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "ajp.psychiatryonline.org",
+      "nimh.nih.gov"
+    ],
+    "posted_iso": "2026-12-04",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
