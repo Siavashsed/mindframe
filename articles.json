@@ -1019,5 +1019,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Nobody Knows Why We Dream, But Four Theories Come Close",
+    "slug": "why-we-dream-rem-sleep-theories",
+    "meta_description": "Why we dream is still open. I compare four REM sleep theories, from random brainstem noise to overnight emotional repair, and say which one I'd back.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/8834638/pexels-photo-8834638.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cell.com",
+      "cambridge.org",
+      "psychiatryonline.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Neuralink's Pig Demo Showed a Brain Chip, Not Mind Reading",
+    "slug": "neuralink-pig-demo-2020-brain-chip",
+    "meta_description": "Neuralink's August 2020 pig demo showed a working brain implant, not mind reading. Here's what Gertrude's chip proved and what neuroscientists said.",
+    "date": "December 15, 2020",
+    "date_iso": "2020-12-15",
+    "author": "Shahnoush Nasiri",
+    "image": "",
+    "outbound_links": [
+      "neuralink.com",
+      "nature.com",
+      "jmir.org",
+      "braingate.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
