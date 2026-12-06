@@ -1058,5 +1058,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Trauma Isn't Filed Away in Your Brain, It's Left Unsorted",
+    "slug": "how-trauma-is-stored-in-brain",
+    "meta_description": "How trauma is stored in the brain: why the hippocampus fails to file frightening memories, and what that means for flashbacks, body sensations and recovery.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/11655062/pexels-photo-11655062.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ptsd.va.gov",
+      "nimh.nih.gov",
+      "nature.com",
+      "apa.org"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Grief Just Became a Diagnosis, and the DSM-5-TR Has Clinicians Split",
+    "slug": "prolonged-grief-disorder-dsm-2022",
+    "meta_description": "Prolonged grief disorder entered the DSM-5-TR in March 2022. Here's what changed, why clinicians are split, and what it means if you're grieving.",
+    "date": "December 21, 2022",
+    "date_iso": "2022-12-21",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/8319597/pexels-photo-8319597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "psychiatry.org",
+      "plos.org",
+      "doi.org",
+      "nih.gov"
+    ],
+    "posted_iso": "2026-12-06",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
