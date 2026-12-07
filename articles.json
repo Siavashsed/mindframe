@@ -1097,5 +1097,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Every Interruption Costs You 23 Minutes of Flow",
+    "slug": "neuroscience-flow-states-deep-focus",
+    "meta_description": "The neuroscience of flow states and deep focus: what your prefrontal cortex does, why interruptions wreck it, and how to protect your attention.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/12585798/pexels-photo-12585798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA Rejected MDMA Therapy in 2024, and Both Sides Had a Point",
+    "slug": "fda-rejects-mdma-therapy-2024-2",
+    "meta_description": "The FDA turned down MDMA-assisted therapy for PTSD in 2024. Here's what the advisory vote, the retractions and the blinding problem mean for psychedelic science.",
+    "date": "December 06, 2024",
+    "date_iso": "2024-12-06",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7089622/pexels-photo-7089622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nature.com",
+      "link.springer.com",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-07",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
