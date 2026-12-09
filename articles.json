@@ -1171,5 +1171,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "You Believe It Because You've Heard It Before, Not Because It's True",
+    "slug": "brain-confuses-familiarity-with-truth-effect-2",
+    "meta_description": "Why your brain confuses familiarity with truth: the illusory truth effect, the studies behind it, and one habit that weakens its grip on you.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/9572365/pexels-photo-9572365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Said No to MDMA Therapy in 2024, and It Was Right",
+    "slug": "fda-mdma-therapy-2024-rejection",
+    "meta_description": "In June 2024 an FDA panel voted down MDMA therapy for PTSD. Here's what the vote showed, why it stung, and what it means for psychedelic science.",
+    "date": "February 26, 2024",
+    "date_iso": "2024-02-26",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7089616/pexels-photo-7089616.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "fda.gov",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
