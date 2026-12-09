@@ -1133,5 +1133,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Paying Yourself to Care Can Kill the Caring",
+    "slug": "psychology-of-motivation-intrinsic-extrinsic",
+    "meta_description": "The psychology of motivation says rewards can replace the drive they're meant to build. Here's what brain scans show about intrinsic and extrinsic drivers.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7252291/pexels-photo-7252291.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "pnas.org",
+      "science.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Australia Let Psychiatrists Prescribe MDMA in 2023 and Nobody Was Ready",
+    "slug": "australia-mdma-psilocybin-prescribing-2023",
+    "meta_description": "Australia became the first country to allow MDMA and psilocybin prescribing in July 2023. Here's the reaction, the evidence, and what it meant for psychiatry.",
+    "date": "August 21, 2023",
+    "date_iso": "2023-08-21",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/5700149/pexels-photo-5700149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tga.gov.au",
+      "nature.com",
+      "nejm.org",
+      "ranzcp.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
