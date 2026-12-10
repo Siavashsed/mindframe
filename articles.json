@@ -1206,5 +1206,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Dopamine Is Why You Start, Not Why You Feel Good",
+    "slug": "dopamine-goal-directed-behavior-effort",
+    "meta_description": "How dopamine shapes goal-directed behavior: it drives effort and prediction, not pleasure. Here's what the research shows and how to use it.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/5466814/pexels-photo-5466814.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "science.org",
+      "doi.org",
+      "nature.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Aduhelm Got Approved in 2021 and Neuroscience Split in Two",
+    "slug": "aduhelm-fda-approval-2021-alzheimers-2",
+    "meta_description": "The FDA approved the Alzheimer's drug Aduhelm in June 2021 on thin evidence. Here's what happened, who objected, and what it meant for brain science.",
+    "date": "July 26, 2021",
+    "date_iso": "2021-07-26",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/11288664/pexels-photo-11288664.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "alz.org",
+      "nia.nih.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
