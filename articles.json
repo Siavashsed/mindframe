@@ -1243,5 +1243,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Cognitive Biases Worth Knowing Are Fewer Than You Think",
+    "slug": "cognitive-biases-worth-knowing-short-list",
+    "meta_description": "Skip the 180-bias poster. Anchoring, defaults and confirmation bias do most of the damage, and here's the research on each and what to do about them.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7256344/pexels-photo-7256344.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "science.org",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Rejected MDMA Therapy and Psychiatry Learned Something",
+    "slug": "fda-rejects-mdma-therapy-ptsd-2024-2",
+    "meta_description": "The FDA said no to MDMA therapy for PTSD in 2024. Here's what the vote, the data and the retractions meant for psychedelic science.",
+    "date": "October 15, 2024",
+    "date_iso": "2024-10-15",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/36123567/pexels-photo-36123567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nature.com",
+      "icer.org",
+      "springer.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
