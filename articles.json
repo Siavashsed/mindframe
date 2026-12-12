@@ -1280,5 +1280,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Chronic Stress Reshapes Your Prefrontal Cortex Faster Than You'd Guess",
+    "slug": "chronic-stress-reshapes-prefrontal-cortex-fast",
+    "meta_description": "Chronic stress thins prefrontal neurons and hands control to older habit circuits. Here's what the research shows and how much of it can reverse.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/3853397/pexels-photo-3853397.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pnas.org",
+      "jneurosci.org",
+      "science.org"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Esketamine Got FDA Approval in March 2019, and the Hard Part Starts Now",
+    "slug": "esketamine-fda-approval-2019-depression-5",
+    "meta_description": "The FDA approved esketamine nasal spray for treatment-resistant depression in March 2019. Here's what the trials show and what it means for psychiatry.",
+    "date": "April 12, 2019",
+    "date_iso": "2019-04-12",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/23496452/pexels-photo-23496452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nimh.nih.gov",
+      "pubmed.ncbi.nlm.nih.gov",
+      "ajp.psychiatryonline.org",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
