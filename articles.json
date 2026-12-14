@@ -1320,5 +1320,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Neuroplasticity Is Real. Your Brain-Training App Is Mostly Theater",
+    "slug": "what-neuroplasticity-actually-means",
+    "meta_description": "Neuroplasticity means your brain changes with experience, not that any app can rewire it. Here's what the research on taxi drivers and exercise shows.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/13845237/pexels-photo-13845237.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pnas.org",
+      "nature.com",
+      "journals.sagepub.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Ketamine Nasal Spray the FDA Approved in 2019 Is Real, Modest and Costly",
+    "slug": "fda-esketamine-nasal-spray-2019-depression",
+    "meta_description": "In March 2019 the FDA approved esketamine nasal spray for treatment-resistant depression. Here's what the trials show and what it changed for psychiatry.",
+    "date": "June 29, 2019",
+    "date_iso": "2019-06-29",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/41351183/pexels-photo-41351183.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "ajp.psychiatryonline.org",
+      "doi.org",
+      "reuters.com",
+      "icer-review.org"
+    ],
+    "posted_iso": "2026-12-14",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
