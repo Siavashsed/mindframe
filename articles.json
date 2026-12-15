@@ -1360,5 +1360,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Default Mode Network Isn't Idle. It's Running the Loop",
+    "slug": "default-mode-network-rumination-mind-wandering",
+    "meta_description": "The default mode network drives mind-wandering and rumination. Here's what the research says, where it's shaky, and what actually quiets the loop.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/3868928/pexels-photo-3868928.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pnas.org",
+      "science.org",
+      "nature.com",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Rejected MDMA Therapy in 2024, and Both Sides Were Right",
+    "slug": "fda-rejects-mdma-therapy-2024-3",
+    "meta_description": "The FDA turned down MDMA-assisted therapy for PTSD in 2024. Here's what the advisory vote, the trial flaws and the fallout meant for psychedelic science.",
+    "date": "January 10, 2024",
+    "date_iso": "2024-01-10",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/6628475/pexels-photo-6628475.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-15",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
