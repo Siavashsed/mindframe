@@ -1397,5 +1397,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Adult Brain Still Rewires, Just Not the Way Apps Promise",
+    "slug": "adult-neuroplasticity-what-you-can-rewire",
+    "meta_description": "Adult neuroplasticity is real, but it's narrower than brain-training ads claim. Here's what research shows you can rewire and what stays stubborn.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/17484970/pexels-photo-17484970.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pnas.org",
+      "nature.com",
+      "cell.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Approved a Ketamine Nasal Spray in 2019 and Psychiatry Split",
+    "slug": "esketamine-fda-approval-2019",
+    "meta_description": "The FDA approved esketamine (Spravato) in March 2019. Here's what the trials showed, what the price meant, and why psychiatrists still disagree.",
+    "date": "May 25, 2019",
+    "date_iso": "2019-05-25",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/15314651/pexels-photo-15314651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "ajp.psychiatryonline.org",
+      "jamanetwork.com",
+      "reuters.com",
+      "biologicalpsychiatryjournal.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
