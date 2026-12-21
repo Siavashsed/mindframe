@@ -1436,5 +1436,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Loneliness Rewires Your Stress Response Before You Notice It",
+    "slug": "loneliness-changes-brain-and-body",
+    "meta_description": "Why loneliness changes the brain and body: threat vigilance, inflammation, gene activity and sleep, plus what the research can and can't prove.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/4011266/pexels-photo-4011266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "genomebiology.biomedcentral.com",
+      "journals.plos.org",
+      "hhs.gov"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "MDMA Therapy Beat Placebo in 2021, With Fine Print",
+    "slug": "mdma-ptsd-phase-3-results-2021",
+    "meta_description": "In May 2021, the first Phase 3 trial of MDMA-assisted therapy for PTSD reported strong results. Here's what it showed and what it left open.",
+    "date": "October 21, 2021",
+    "date_iso": "2021-10-21",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/276746/pexels-photo-276746.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "nimh.nih.gov",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-21",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
