@@ -1474,5 +1474,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "36 Labs Tested Willpower Burnout. The Famous Effect Nearly Vanished.",
+    "slug": "decision-fatigue-ego-depletion-replication",
+    "meta_description": "Decision fatigue and ego depletion after the replication crisis: what failed, what barely held, and what to do about your own tired choices.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/6632854/pexels-photo-6632854.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA Approves $56,000 Alzheimer's Drug Its Own Advisers Rejected",
+    "slug": "aduhelm-fda-approval-2021-alzheimers-3",
+    "meta_description": "The FDA approved Aduhelm for Alzheimer's in June 2021. Here's what the trials showed, why experts quit, and what families should ask.",
+    "date": "May 04, 2021",
+    "date_iso": "2021-05-04",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/19957222/pexels-photo-19957222.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "science.org",
+      "fda.gov",
+      "accessdata.fda.gov",
+      "statnews.com",
+      "cms.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
