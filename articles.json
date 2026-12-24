@@ -1511,5 +1511,48 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Left Brain Is Real. Your 'Left-Brained' Personality Isn't.",
+    "slug": "left-brain-right-brain-myth-truth",
+    "meta_description": "Left brain vs. right brain: the two halves do specialize, but you don't have a dominant one. Here's where the myth started and what's true.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/8471867/pexels-photo-8471867.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "britannica.com",
+      "doi.org",
+      "nobelprize.org",
+      "drawright.com",
+      "frontiersin.org",
+      "journals.plos.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Low Serotonin Story of Depression Just Hit a Wall",
+    "slug": "serotonin-depression-review-2022",
+    "meta_description": "A July 2022 review found no consistent evidence that low serotonin causes depression. Here's what it means, and what it doesn't.",
+    "date": "June 09, 2022",
+    "date_iso": "2022-06-09",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/4021819/pexels-photo-4021819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "sciencemediacentre.org",
+      "journals.plos.org",
+      "thelancet.com",
+      "bmj.com",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
