@@ -1554,5 +1554,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Familiarity Feels Like Truth, and Knowing Better Won't Save You",
+    "slug": "why-familiarity-feels-like-truth",
+    "meta_description": "Why your brain confuses familiarity with truth, what repetition studies really show, and one habit that helps you catch it.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/5921964/pexels-photo-5921964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "70 Teams Got the Same Brain Scans. They Disagreed.",
+    "slug": "70-teams-same-brain-scans-fmri",
+    "meta_description": "A 2020 fMRI study gave 70 teams identical brain scans and got different answers. Here's what that means for the brain headlines you read.",
+    "date": "February 04, 2020",
+    "date_iso": "2020-02-04",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7089030/pexels-photo-7089030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pnas.org",
+      "journals.sagepub.com",
+      "neurovault.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
