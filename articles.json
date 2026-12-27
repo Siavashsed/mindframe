@@ -1590,5 +1590,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Dopamine Decides What's Worth the Work, Not What Feels Good",
+    "slug": "dopamine-goal-directed-behavior-effort-2",
+    "meta_description": "Dopamine shapes goal-directed behavior by weighing reward against effort. Here's what the research shows, and where it's still being argued.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7683819/pexels-photo-7683819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Just Said No to MDMA Therapy, and It's Complicated",
+    "slug": "fda-rejects-mdma-therapy-2024-4",
+    "meta_description": "The FDA declined to approve MDMA therapy for PTSD in August 2024. Here's why, what the trials showed, and what it means now.",
+    "date": "September 01, 2024",
+    "date_iso": "2024-09-01",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/36777527/pexels-photo-36777527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "fda.gov",
+      "link.springer.com",
+      "canada.ca"
+    ],
+    "posted_iso": "2026-12-27",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
