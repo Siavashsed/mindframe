@@ -1627,5 +1627,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Knowing Your Biases Won't Save You. A Few Rules Might",
+    "slug": "cognitive-biases-knowing-wont-save-you",
+    "meta_description": "The cognitive biases worth knowing are the ones you can set a rule against: anchoring, planning, confirmation and your own blind spot.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/29509412/pexels-photo-29509412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "124 Scientists Just Called a Top Consciousness Theory Pseudoscience",
+    "slug": "consciousness-theory-pseudoscience-fight-2023",
+    "meta_description": "The 2023 consciousness fight over Integrated Information Theory: what the brain data showed, why 124 researchers revolted, and what I make of it.",
+    "date": "September 03, 2023",
+    "date_iso": "2023-09-03",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/10292620/pexels-photo-10292620.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "osf.io",
+      "biorxiv.org",
+      "nature.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
