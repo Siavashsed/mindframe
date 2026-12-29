@@ -1662,5 +1662,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Month of Exam Stress Can Jam Your Prefrontal Cortex",
+    "slug": "chronic-stress-prefrontal-cortex-recovery",
+    "meta_description": "Chronic stress weakens the prefrontal cortex, your brain's planner. Here's what studies show, what they don't, and why recovery matters.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/9063398/pexels-photo-9063398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jneurosci.org",
+      "nature.com",
+      "pnas.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Just Said No to MDMA Therapy, and It's Right",
+    "slug": "fda-rejects-mdma-therapy-ptsd-2024-3",
+    "meta_description": "The FDA declined to approve MDMA therapy for PTSD in August 2024. Here's what the trials showed, where they broke, and why I think the call was right.",
+    "date": "May 19, 2024",
+    "date_iso": "2024-05-19",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7699407/pexels-photo-7699407.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "ptsd.va.gov",
+      "fda.gov",
+      "healthquality.va.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
