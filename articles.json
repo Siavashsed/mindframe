@@ -1700,5 +1700,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Adult Brain Can Still Rewire, but It Drives Hard Bargains",
+    "slug": "adult-neuroplasticity-what-can-rewire",
+    "meta_description": "Adult neuroplasticity is real, but picky. Here's what your brain can rewire, what it resists, and why practice beats brain games.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/17951063/pexels-photo-17951063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "journals.sagepub.com",
+      "ftc.gov",
+      "pnas.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Just Authorized an ADHD Video Game. Read Closely.",
+    "slug": "fda-adhd-video-game-endeavorrx-2020",
+    "meta_description": "The FDA has authorized EndeavorRx, a video game for kids with ADHD. Here's what the 2020 trial showed, and what it didn't.",
+    "date": "May 05, 2020",
+    "date_iso": "2020-05-05",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/8185900/pexels-photo-8185900.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nature.com",
+      "doi.org",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
