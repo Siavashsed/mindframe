@@ -1740,5 +1740,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Racing Heart Doesn't Know If You're Scared or Excited",
+    "slug": "interoception-shapes-your-emotions",
+    "meta_description": "Interoception is how you sense your body, and it shapes what you feel. Here's what the research shows, and where it gets shaky.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/32294526/pexels-photo-32294526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pnas.org",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FDA Just OK'd a Video Game for ADHD. Read Carefully.",
+    "slug": "fda-adhd-video-game-endeavorrx-2020-2",
+    "meta_description": "The FDA authorized EndeavorRx, a video game for kids with ADHD, in June 2020. Here's what the trial showed and what it didn't.",
+    "date": "July 04, 2020",
+    "date_iso": "2020-07-04",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7382360/pexels-photo-7382360.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "thelancet.com",
+      "tandfonline.com",
+      "journals.sagepub.com",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
