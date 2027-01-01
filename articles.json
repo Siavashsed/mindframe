@@ -1779,5 +1779,48 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Teen Isn't Reckless Alone. Add Two Friends and Watch",
+    "slug": "adolescent-brain-risk-friends-watching",
+    "meta_description": "Why adolescent brain risk taking spikes when friends are watching, what the studies show, where they fall short, and one thing to try tonight.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/19527108/pexels-photo-19527108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "aaafoundation.org",
+      "cdc.gov",
+      "cell.com",
+      "doi.org",
+      "ontario.ca",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Leqembi Just Won Full FDA Approval. Read the 0.45 First",
+    "slug": "leqembi-fda-approval-2023-small-benefit",
+    "meta_description": "The FDA's 2023 Leqembi approval is a real Alzheimer's first. The benefit is small, the risks are real, and both facts matter.",
+    "date": "March 13, 2023",
+    "date_iso": "2023-03-13",
+    "author": "Shahnoush Nasiri",
+    "image": "https://images.pexels.com/photos/7446998/pexels-photo-7446998.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nejm.org",
+      "doi.org",
+      "eisai.com",
+      "cms.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
